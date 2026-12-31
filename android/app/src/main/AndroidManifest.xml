@@ -6,7 +6,7 @@
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher"
         android:supportsRtl="true"
-        android:theme="@style/Theme.PyPath">
+        android:theme="@style/Theme.PyPath.Starting">
         <activity
             android:name=".MainActivity"
             android:exported="true"
